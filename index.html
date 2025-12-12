@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="assets/logo.svg" alt="Dealsbe Logo" height="40" />
+        </a>
+
+        <input
+          type="checkbox"
+          id="navbar-toggle"
+          class="navbar-toggle-checkbox"
+        />
+        <label for="navbar-toggle" class="navbar-toggler">
+          <span class="navbar-toggler-icon"></span>
+        </label>
+
+        <div class="navbar-collapse">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Development</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Data</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Marketing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">AI Tools</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">No-Code</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Hosting</a>
+            </li>
+          </ul>
+
+          <div class="d-flex">
+            <a href="#" class="btn btn-outline-primary me-2">Sign In</a>
+            <a href="#" class="btn btn-primary">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h1 class="hero-title">
+              Unlock over <span class="text-gradient">$1,000,000</span> in
+              savings on top software
+            </h1>
+            <p class="hero-subtitle">
+              Discover top software and SaaS deals tailored for developers. Save
+              on the best tools for development, AI, no-code solutions, hosting,
+              VPNs, and more.
+            </p>
+            <div class="hero-buttons">
+              <a href="#deals" class="btn btn-primary btn-lg">Explore Deals</a>
+              <a href="#how-it-works" class="btn btn-outline-light btn-lg"
+                >How It Works</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image">
+              <div class="floating-card card-1">
+                <div class="floating-card-content">
+                  <h5>Up to 80% Off</h5>
+                  <p>Development Tools</p>
+                </div>
+              </div>
+              <div class="floating-card card-2">
+                <div class="floating-card-content">
+                  <h5>AI Tools</h5>
+                  <p>Boost Productivity</p>
+                </div>
+              </div>
+              <div class="floating-card card-3">
+                <div class="floating-card-content">
+                  <h5>No-Code</h5>
+                  <p>Save $500+</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">Browse by Category</h2>
+
+        <div class="row">
+          <div class="col-md-6 col-lg-3 mb-4">
+            <a href="#" class="category-card">
+              <div class="category-icon development">
+                <i class="fas fa-code"></i>
+              </div>
+              <h4>Development</h4>
+              <p>Top Development Tools and SaaS Deals for Developers</p>
+              <span class="category-link"
+                >View Deals <i class="fas fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+
+          <div class="col-md-6 col-lg-3 mb-4">
+            <a href="#" class="category-card">
+              <div class="category-icon data">
+                <i class="fas fa-database"></i>
+              </div>
+              <h4>Data</h4>
+              <p>
+                Best Data Software Deals for Developers - Analytics, Management
+                & More
+              </p>
+              <span class="category-link"
+                >View Deals <i class="fas fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+
+          <div class="col-md-6 col-lg-3 mb-4">
+            <a href="#" class="category-card">
+              <div class="category-icon marketing">
+                <i class="fas fa-bullhorn"></i>
+              </div>
+              <h4>Marketing</h4>
+              <p>
+                Exclusive Marketing Software Deals for Developers and Startups
+              </p>
+              <span class="category-link"
+                >View Deals <i class="fas fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+
+          <div class="col-md-6 col-lg-3 mb-4">
+            <a href="#" class="category-card">
+              <div class="category-icon ai">
+                <i class="fas fa-robot"></i>
+              </div>
+              <h4>AI Tools</h4>
+              <p>
+                AI Tools and Software Deals for Developers - Boost Your
+                Productivity
+              </p>
+              <span class="category-link"
+                >View Deals <i class="fas fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deals" class="deals-section py-5 bg-light">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-5">
+          <h2 class="section-title">Featured Deals</h2>
+          <a href="#" class="btn btn-outline-primary">View All Deals</a>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="deal-card">
+              <div class="deal-badge">SAVE 80%</div>
+              <div class="deal-image">
+                <img src="assets/deal1.jpg" alt="WebStorm IDE" />
+              </div>
+              <div class="deal-content">
+                <div class="deal-category">Development</div>
+                <h3 class="deal-title">WebStorm</h3>
+                <p class="deal-description">
+                  Professional IDE for JavaScript and related technologies.
+                </p>
+                <div class="deal-price">
+                  <span class="original-price">$199/yr</span>
+                  <span class="current-price">$39.80/yr</span>
+                </div>
+                <div class="deal-meta">
+                  <span><i class="fas fa-clock"></i> 2 days left</span>
+                  <span><i class="fas fa-users"></i> 124 claimed</span>
+                </div>
+                <a href="#deal1-modal" class="btn btn-primary btn-block mt-3"
+                  >Get This Deal</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="deal-card">
+              <div class="deal-badge">SAVE 60%</div>
+              <div class="deal-image">
+                <img src="assets/deal2.jpg" alt="Figma Design Tool" />
+              </div>
+              <div class="deal-content">
+                <div class="deal-category">Design</div>
+                <h3 class="deal-title">Figma Pro</h3>
+                <p class="deal-description">
+                  Collaborative interface design tool with advanced prototyping.
+                </p>
+                <div class="deal-price">
+                  <span class="original-price">$144/yr</span>
+                  <span class="current-price">$57.60/yr</span>
+                </div>
+                <div class="deal-meta">
+                  <span><i class="fas fa-clock"></i> 5 days left</span>
+                  <span><i class="fas fa-users"></i> 89 claimed</span>
+                </div>
+                <a href="#deal2-modal" class="btn btn-primary btn-block mt-3"
+                  >Get This Deal</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="deal-card">
+              <div class="deal-badge">SAVE 75%</div>
+              <div class="deal-image">
+                <img src="assets/deal3.jpg" alt="GitHub Copilot" />
+              </div>
+              <div class="deal-content">
+                <div class="deal-category">AI Tools</div>
+                <h3 class="deal-title">GitHub Copilot</h3>
+                <p class="deal-description">
+                  AI pair programmer that suggests code in real-time.
+                </p>
+                <div class="deal-price">
+                  <span class="original-price">$120/yr</span>
+                  <span class="current-price">$30/yr</span>
+                </div>
+                <div class="deal-meta">
+                  <span><i class="fas fa-clock"></i> 7 days left</span>
+                  <span><i class="fas fa-users"></i> 256 claimed</span>
+                </div>
+                <a href="#deal3-modal" class="btn btn-primary btn-block mt-3"
+                  >Get This Deal</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works-section py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">How It Works</h2>
+
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="step-card">
+              <div class="step-number">1</div>
+              <div class="step-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <h4>Browse Deals</h4>
+              <p>
+                Explore thousands of exclusive deals on top software for
+                developers and startups.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="step-card">
+              <div class="step-number">2</div>
+              <div class="step-icon">
+                <i class="fas fa-hand-pointer"></i>
+              </div>
+              <h4>Claim Deal</h4>
+              <p>
+                Click "Get This Deal" to unlock exclusive pricing available only
+                through our platform.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="step-card">
+              <div class="step-number">3</div>
+              <div class="step-icon">
+                <i class="fas fa-rocket"></i>
+              </div>
+              <h4>Get Software</h4>
+              <p>
+                Receive your license or access details immediately after
+                claiming the deal.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="step-card">
+              <div class="step-number">4</div>
+              <div class="step-icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <h4>Grow Faster</h4>
+              <p>
+                Use premium tools at a fraction of the cost to accelerate your
+                development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="css-modal" id="deal1-modal">
+      <div class="css-modal-overlay"></div>
+      <div class="css-modal-content">
+        <div class="css-modal-header">
+          <h3>WebStorm Deal</h3>
+          <a href="#" class="css-modal-close">&times;</a>
+        </div>
+        <div class="css-modal-body">
+          <p>You're about to claim the WebStorm deal at 80% off!</p>
+          <p>This deal includes:</p>
+          <ul>
+            <li>Full WebStorm Professional license</li>
+            <li>1 year of updates</li>
+            <li>Priority email support</li>
+          </ul>
+          <p>
+            After claiming, you'll receive your license key via email within 5
+            minutes.
+          </p>
+          <a href="#" class="btn btn-primary btn-lg">Claim This Deal Now</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <img
+              src="assets/logo.svg"
+              alt="Dealsbe Logo"
+              height="40"
+              class="mb-3"
+            />
+            <p class="footer-text">
+              Discover top software and SaaS deals tailored for developers. Save
+              on the best tools for development, AI, no-code solutions, hosting,
+              VPNs, and more.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-product-hunt"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-4 mb-4">
+            <h5 class="footer-heading">Categories</h5>
+            <ul class="footer-links">
+              <li><a href="#">Development</a></li>
+              <li><a href="#">Data</a></li>
+              <li><a href="#">Marketing</a></li>
+              <li><a href="#">AI Tools</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-4 mb-4">
+            <h5 class="footer-heading">Company</h5>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">How It Works</a></li>
+              <li><a href="#">Submit a Deal</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-4 mb-4">
+            <h5 class="footer-heading">Subscribe</h5>
+            <p class="footer-text">
+              Get weekly updates on the best developer deals.
+            </p>
+            <form class="subscribe-form">
+              <div class="input-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Your email address"
+                  aria-label="Email"
+                />
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div class="row">
+          <div class="col-md-6">
+            <p class="copyright">© 2025 Dealsbe. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <ul class="footer-links inline">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#" class="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+  </body>
+</html>
